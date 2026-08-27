@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vedakshari Portfolio | Computer Science & IT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="noise"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-mark">V</span><span>VEDAKSHARI</span></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a class="active" href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="header-cta" href="Vedakshari Resume.pdf" target="_blank" rel="noopener">Resume ↗</a>
+  </header>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="dot"></span> COMPUTER SCIENCE & ENGINEERING</div>
+        <h1>Code.<br><em>Build. Solve.</em></h1>
+        <p class="hero-text">
+          I’m <strong>Katakamsetti Vedakshari</strong>, a B.Tech student in Computer Science
+          and Engineering (Information Technology) at Lakireddy Bali Reddy College of Engineering.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">View my projects <span>↗</span></a>
+          <a class="btn btn-ghost" href="#contact">Get in touch</a>
+        </div>
+        <div class="quick-stats">
+          <div><strong>2024–28</strong><span>B.Tech CSE (IT)</span></div>
+          <div><strong>6</strong><span>Featured Projects</span></div>
+          <div><strong>94.77%</strong><span>ML Accuracy</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal delay-1">
+        <div class="orb orb-a"></div>
+        <div class="orb orb-b"></div>
+        <div class="code-panel">
+          <div class="code-head"><span>VEDAKSHARI.DEV</span><span>01</span></div>
+          <div class="code-body">
+            <span class="muted">const</span> <b>skills</b> = [<br>
+            &nbsp;&nbsp;<i>Python</i>, <i>Java</i>, <i>C</i>,<br>
+            &nbsp;&nbsp;<i>MERN Stack</i>, <i>FastAPI</i>,<br>
+            &nbsp;&nbsp;<i>MongoDB</i>, <i>Firebase</i><br>
+            ];<br><br>
+            <span class="muted">return</span> <b>build</b>(<i>ideas</i>);
+          </div>
+          <div class="code-foot"><span>FULL-STACK</span><span>AI / ML</span><span>IoT</span></div>
+        </div>
+        <div class="floating-card card-one"><span class="mini-icon">⌘</span><div><b>Full Stack</b><small>MERN • FastAPI • Socket.io</small></div></div>
+        <div class="floating-card card-two"><span class="mini-icon">✦</span><div><b>AI / ML + IoT</b><small>Crop recommendation</small></div></div>
+      </div>
+    </section>
+
+    <section id="about" class="section split reveal">
+      <div class="section-label">01 — PROFILE</div>
+      <div class="section-content">
+        <h2>Computer Science.<br><span>Technology in action.</span></h2>
+        <p class="lead">
+          B.Tech student in Computer Science and Engineering (Information Technology),
+          studying at Lakireddy Bali Reddy College of Engineering from December 2024 to July 2028.
+        </p>
+        <p>
+          My technical experience covers programming, full-stack development, databases,
+          AI/ML, mobile application development and IoT-based systems. I also bring effective
+          communication, stakeholder management, people management and adaptability.
+        </p>
+        <div class="pill-row">
+          <span>Python</span><span>Java</span><span>C</span><span>MERN</span><span>FastAPI</span><span>MongoDB</span><span>Firebase</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects-section">
+      <div class="section-heading reveal">
+        <div class="section-label">02 — PROJECTS</div>
+        <h2>Selected <span>work.</span></h2>
+        <p>Academic and internship projects across machine learning, IoT, Flutter, MERN stack and digital document workflows.</p>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project featured reveal">
+          <div class="project-number">01</div>
+          <div class="project-content">
+            <div class="project-meta">MINOR PROJECT • MACHINE LEARNING + IOT</div>
+            <h3>Environmental Analysis for Crop Recommendation</h3>
+            <p>Built an intelligent crop selection system using soil and weather conditions, integrated pH, temperature, humidity and NPK sensors, Arduino Nano, RS-485 communication and a Random Forest Classifier.</p>
+            <div class="project-result"><strong>94.77%</strong><span>prediction accuracy</span></div>
+            <div class="tags"><span>Python</span><span>Random Forest</span><span>Arduino Nano</span><span>IoT</span></div>
+          </div>
+          <div class="project-art chart-art"><div class="bars"><i></i><i></i><i></i><i></i><i></i></div><span>94.77%</span></div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-number">02</div>
+          <div class="project-content">
+            <div class="project-meta">MINOR PROJECT • FLUTTER</div>
+            <h3>VoltRescue</h3>
+            <p>A two-interface consumer and service-provider platform for real-time EV charging support through location-based service requests.</p>
+            <div class="tags"><span>Flutter</span><span>Firebase</span><span>OpenStreetMap</span><span>flutter_map</span></div>
+          </div>
+          <div class="project-art map-art"><div class="pin">+</div><div class="route"></div></div>
+        </article>
+
+        <article class="project reveal delay-1">
+          <div class="project-number">03</div>
+          <div class="project-content">
+            <div class="project-meta">MINOR PROJECT • RFID + ARDUINO</div>
+            <h3>Attendance Detection Using RFID</h3>
+            <p>Developed an RFID-based attendance system using readers and tags linked to a real-time logging backend database for accurate, tamper-evident monitoring.</p>
+            <div class="tags"><span>RFID</span><span>Arduino</span><span>Database</span></div>
+          </div>
+          <div class="project-art rfid-art"><div class="rfid-ring"></div><div class="rfid-wave"></div></div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-number">04</div>
+          <div class="project-content">
+            <div class="project-meta">INTERNSHIP • MERN STACK</div>
+            <h3>Freelance Marketplace Platform</h3>
+            <p>Full-stack marketplace similar to Fiverr with gigs, orders, authentication, role-based workflows, real-time chat, reviews and payment simulation.</p>
+            <div class="tags"><span>React.js</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>Socket.io</span></div>
+          </div>
+          <div class="project-art marketplace-art"><span>GIG</span><span>ORDER</span><span>CHAT</span></div>
+        </article>
+
+        <article class="project reveal delay-1">
+          <div class="project-number">05</div>
+          <div class="project-content">
+            <div class="project-meta">INTERNSHIP • MERN STACK</div>
+            <h3>Digital Document Signature Platform</h3>
+            <p>Web platform for uploading documents, placing draggable signatures, previewing PDFs and securely managing signed files.</p>
+            <div class="tags"><span>React.js</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>JWT</span></div>
+          </div>
+          <div class="project-art document-art"><div class="paper"><span>✓</span><small>PDF</small></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills-section">
+      <div class="section-label">03 — SKILLS</div>
+      <div class="skills-layout reveal">
+        <div>
+          <h2>Technical<br><span>toolkit.</span></h2>
+          <p class="lead">Technologies and tools listed in my resume.</p>
+        </div>
+        <div class="skill-list">
+          <div class="skill-item"><span>01</span><div><b>Python • Java • C</b><small>Languages</small></div><strong>→</strong></div>
+          <div class="skill-item"><span>02</span><div><b>HTML • CSS (Basic)</b><small>Web technologies</small></div><strong>→</strong></div>
+          <div class="skill-item"><span>03</span><div><b>MERN Stack • FastAPI • Socket.io</b><small>Frameworks</small></div><strong>→</strong></div>
+          <div class="skill-item"><span>04</span><div><b>MongoDB • Firebase Firestore • Firebase Console</b><small>Databases</small></div><strong>→</strong></div>
+          <div class="skill-item"><span>05</span><div><b>GitHub • Postman • Microsoft Excel • PowerPoint • MongoDB Compass</b><small>Tools</small></div><strong>→</strong></div>
+          <div class="skill-item"><span>06</span><div><b>Programiz • Jupyter Notebook • Visual Studio Code</b><small>Platforms</small></div><strong>→</strong></div>
+          <div class="skill-item"><span>07</span><div><b>Effective Communication • Stakeholder Management • People Management • Adaptability</b><small>Soft skills</small></div><strong>→</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section journey-section">
+      <div class="section-heading reveal">
+        <div class="section-label">04 — EDUCATION</div>
+        <h2>Academic <span>journey.</span></h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="time">DEC 2024 — JULY 2028</div>
+          <div class="timeline-card"><h3>B.Tech in Computer Science and Engineering (Information Technology)</h3><p>Lakireddy Bali Reddy College of Engineering • Vijayawada, India</p></div>
+        </div>
+      </div>
+
+      <div class="certifications reveal">
+        <div class="section-label">CERTIFICATES</div>
+        <div class="cert-grid">
+          <div><b>Python Programming</b><span>Data cleaning, visualization and basic statistical analysis using Pandas, Matplotlib and Seaborn.</span></div>
+          <div><b>Internship On Artificial Intelligence</b><span>Practical exposure to core Artificial Intelligence and Machine Learning techniques and real-world applications.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact section reveal">
+      <div class="contact-glow"></div>
+      <div class="section-label">05 — CONTACT</div>
+      <h2>Let’s connect<br><em>and build.</em></h2>
+      <p>For opportunities, collaboration or project discussions.</p>
+      <a class="email-link" href="mailto:vedaksharikatakamsetti@gmail.com">vedaksharikatakamsetti@gmail.com ↗</a>
+      <div class="contact-links">
+        <a href="tel:+919398243184">+91 9398243184</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 VEDAKSHARI PORTFOLIO</span>
+    <span>COMPUTER SCIENCE • IT • DEVELOPMENT</span>
+  </footer>
+  <button id="backToTop" aria-label="Back to top">↑</button>
+</body>
+</html>
